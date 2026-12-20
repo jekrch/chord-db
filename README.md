@@ -153,3 +153,7 @@ docker compose --profile export up data-generator
 ```
 
 The files are written to `./output`.
+
+## License
+
+[MIT](LICENSE)
