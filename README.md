@@ -55,15 +55,23 @@ Returns:
 "mode",              "key_name",   "mode_note_names",          "mode_notes"
 Aeolian,             A,            "A, B, C, D, E, F, G",      "10, 12, 13, 15, 17, 18, 20"
 Altered Scale,       A,            "A, Bb, C, Db, Eb, F, G",   "10, 11, 13, 14, 16, 18, 20"
+Bebop Dominant,      A,            "A, B, Db, D, E, Gb, G, Ab", "10, 12, 14, 15, 17, 19, 20, 21"
+Bebop Major,         A,            "A, B, Db, D, E, F, Gb, Ab", "10, 12, 14, 15, 17, 18, 19, 21"
+Bebop Minor,         A,            "A, B, C, D, E, Gb, G, Ab", "10, 12, 13, 15, 17, 19, 20, 21"
 Dorian,              A,            "A, B, C, D, E, F#, G",     "10, 12, 13, 15, 17, 19, 20"
 Dorian b2,           A,            "A, Bb, C, D, E, F#, G",    "10, 11, 13, 15, 17, 19, 20"
+Harmonic Minor,      A,            "A, B, C, D, E, F, Ab",     "10, 12, 13, 15, 17, 18, 21"
 Ionian,              A,            "A, B, C#, D, E, F#, G#",   "10, 12, 14, 15, 17, 19, 21"
 Locrian,             A,            "A, Bb, C, D, Eb, F, G",    "10, 11, 13, 15, 16, 18, 20"
 Locrian #2,          A,            "A, B, C, D, Eb, F, G",     "10, 12, 13, 15, 16, 18, 20"
 Lydian,              A,            "A, B, C#, D#, E, F#, G#",  "10, 12, 14, 16, 17, 19, 21"
 Lydian Augmented,    A,            "A, B, C#, D#, E#, F#, G#", "10, 12, 14, 16, 18, 19, 21"
 Lydian Dominant,     A,            "A, B, C#, D#, E, F#, G",   "10, 12, 14, 16, 17, 19, 20"
+Major Blues,         A,            "A, B, C, Db, E, Gb",       "10, 12, 13, 14, 17, 19"
+Major Pentatonic,    A,            "A, B, Db, E, Gb",          "10, 12, 14, 17, 19"
 Melodic Minor,       A,            "A, B, C, D, E, F#, G#",    "10, 12, 13, 15, 17, 19, 21"
+Minor Blues,         A,            "A, C, D, Eb, E, G",        "10, 13, 15, 16, 17, 20"
+Minor Pentatonic,    A,            "A, C, D, E, G",            "10, 13, 15, 17, 20"
 Mixolydian,          A,            "A, B, C#, D, E, F#, G",    "10, 12, 14, 15, 17, 19, 20"
 Mixolydian b6,       A,            "A, B, C#, D, E, F, G",     "10, 12, 14, 15, 17, 18, 20"
 Phrygian,            A,            "A, Bb, C, D, E, F, G",     "10, 11, 13, 15, 17, 18, 20"
@@ -96,17 +104,24 @@ WHERE mscv.mode = 'Ionian' AND
 ```
 Returns:
 ```
-"mode"      "key_name"  "chord_name"    "chord_notes"   "mode_chord_note_diff"  "mode_chord_note_diff_count"
-"Ionian"    "C"         "Am"            "{1,5,10}"      "{}"                     "0"
-"Ionian"    "C"         "Am7"           "{1,5,8,10}"    "{}"                     "0"
-"Ionian"    "C"         "Am9"           "{1,5,8,10}"    "{}"                     "0"
-"Ionian"    "C"         "A5"            "{5,10}"        "{}"                     "0"
-"Ionian"    "C"         "Asus2"         "{5,10,12}"     "{}"                     "0"
-"Ionian"    "C"         "Asus4"         "{3,5,10}"      "{}"                     "0"
-"Ionian"    "C"         "Am11"          "{1,3,5,8,10}"  "{}"                     "0"
-"Ionian"    "C"         "A7sus4"        "{3,5,8,10}"    "{}"                     "0"
-"Ionian"    "C"         "Am7#5"         "{1,6,8,10}"    "{}"                     "0"
-"Ionian"    "C"         "A9sus4"        "{3,5,8,10}"    "{}"                     "0"
+"mode"      "key_name"  "chord_name"         "chord_notes"           "mode_chord_note_diff"  "mode_chord_note_diff_count"
+"Ionian"    "C"         "Am"                 "10, 13, 17"            "{}"                    "0"
+"Ionian"    "C"         "Am add(2)"          "10, 12, 13, 17"        "{}"                    "0"
+"Ionian"    "C"         "Am add(2) add(4)"   "10, 12, 13, 15, 17"    "{}"                    "0"
+"Ionian"    "C"         "Am add(4)"          "10, 13, 15, 17"        "{}"                    "0"
+"Ionian"    "C"         "Am add(9)"          "10, 12, 13, 17"        "{}"                    "0"
+"Ionian"    "C"         "Am7"                "10, 13, 17, 20"        "{}"                    "0"
+"Ionian"    "C"         "Am7#5"              "10, 13, 18, 20"        "{}"                    "0"
+"Ionian"    "C"         "Am7 add(4)"         "10, 13, 15, 17, 32"    "{}"                    "0"
+"Ionian"    "C"         "Am9"                "10, 13, 17, 20"        "{}"                    "0"
+"Ionian"    "C"         "Am11"               "10, 13, 17, 20, 27"    "{}"                    "0"
+"Ionian"    "C"         "A5"                 "10, 17"                "{}"                    "0"
+"Ionian"    "C"         "Asus2"              "10, 12, 17"            "{}"                    "0"
+"Ionian"    "C"         "Asus2sus4"          "10, 12, 15, 17"        "{}"                    "0"
+"Ionian"    "C"         "Asus4"              "10, 15, 17"            "{}"                    "0"
+"Ionian"    "C"         "A7sus2"             "10, 12, 17, 20"        "{}"                    "0"
+"Ionian"    "C"         "A7sus4"             "10, 15, 17, 20"        "{}"                    "0"
+"Ionian"    "C"         "A9sus4"             "10, 15, 17, 20"        "{}"                    "0"
 ```
 
 <br>
@@ -121,14 +136,14 @@ Generate the smoothest four-chord progression in C Ionian, starting on `Cmaj7`:
 ```
 SELECT * FROM fn_smooth_progression('Ionian', 'C', 'Cmaj7', 4);
 ```
-Returns (columns `step, chord, vl_from_prev, total_cost`), e.g.:
+Returns, e.g.:
 ```
- step | chord     | vl_from_prev | total_cost
-------+-----------+--------------+------------
-    1 | Cmaj7     |            0 |          4
-    2 | Am add(2) |            2 |          4
-    3 | Esus4     |            1 |          4
-    4 | Fb5       |            1 |          4
+ progression_id | step | chord     | vl_from_prev | total_cost
+----------------+------+-----------+--------------+------------
+              1 |    1 | Cmaj7     |            0 |          4
+              1 |    2 | Am add(2) |            2 |          4
+              1 |    3 | Esus4     |            1 |          4
+              1 |    4 | Fb5       |            1 |          4
 ```
 
 Supporting building blocks: `fn_voice_leading_distance(int[], int[])` (metric between two pitch-class sets), `mode_key_chord_view` (graph nodes, the diatonic chords of a key/mode), and `mode_key_chord_edge_view` (weighted edges). See [`flyway/sql/views/R__voice_leading.sql`](flyway/sql/views/R__voice_leading.sql) for the implementation.
